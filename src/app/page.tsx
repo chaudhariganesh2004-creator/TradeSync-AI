@@ -1,5 +1,5 @@
-import { TradeSyncApp } from "@/components/TradeSyncApp";
+import { TradeSyncTerminal } from "@/components/TradeSyncTerminal";
 
 export default function HomePage() {
-  return <TradeSyncApp />;
+  return <TradeSyncTerminal />;
 }

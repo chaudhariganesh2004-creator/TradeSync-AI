@@ -24,19 +24,32 @@ export function formatCompactUSD(amount: number): string {
   return formatUSD(amount);
 }
 
-export function truncateHash(hash: string, start = 8, end = 5): string {
+export function truncateHash(hash: string, start = 10, end = 6): string {
   if (hash.length <= start + end + 3) return hash;
   return `${hash.slice(0, start)}...${hash.slice(-end)}`;
 }
 
-export function generateProofHash(seed: string): string {
-  let acc = 2166136261;
+export function generateSha256Hex(seed: string): string {
+  let h1 = 0x6a09e667;
+  let h2 = 0xbb67ae85;
+  let h3 = 0x3c6ef372;
+  let h4 = 0xa54ff53a;
   for (let i = 0; i < seed.length; i++) {
-    acc ^= seed.charCodeAt(i);
-    acc = Math.imul(acc, 16777619);
+    const ch = seed.charCodeAt(i);
+    h1 = Math.imul(h1 ^ ch, 2654435761);
+    h2 = Math.imul(h2 ^ (ch << 3), 2246822519);
+    h3 = Math.imul(h3 ^ (ch << 5), 3266489917);
+    h4 = Math.imul(h4 ^ (ch << 7), 668265263);
   }
-  const hex1 = Math.abs(acc).toString(16).toUpperCase().padStart(8, "A");
-  const hex2 = Math.abs(Math.imul(acc, 31)).toString(16).toUpperCase().padStart(8, "4");
-  const hex3 = Math.abs(Math.imul(acc, 97)).toString(16).toUpperCase().padStart(4, "B");
-  return `0x7F4A${hex1.slice(0, 4)}${hex2.slice(0, 6)}${hex3.slice(0, 3)}B92`;
+  const part = (n: number) => (n >>> 0).toString(16).padStart(8, "0");
+  return (
+    part(h1) +
+    part(h2) +
+    part(h3) +
+    part(h4) +
+    part(h1 ^ h3) +
+    part(h2 ^ h4) +
+    part(h1 + h2) +
+    part(h3 + h4)
+  );
 }

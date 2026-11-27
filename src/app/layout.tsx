@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "TradeSync AI | GIFT City ITFS Risk Oracle & Syndication Platform",
+  title: "TradeSync AI | GIFT City IFSC Risk Oracle & Syndication Terminal",
   description:
-    "Institutional DeepTech Proof-of-Trade Risk Oracle and Cross-Border Invoice Syndication Infrastructure for GIFT City IBUs and Global Investors.",
+    "Institutional DeepTech 6-Point Proof-of-Trade Risk Oracle and Secondary Trade Syndication Exchange for GIFT City IBUs and Global Institutional Investors.",
 };
 
 export default function RootLayout({
@@ -13,8 +13,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body className="min-h-screen bg-slate-50 text-[#0B162C] antialiased selection:bg-emerald-500/20 selection:text-[#0B162C]">
+    <html lang="en" className="dark">
+      <body className="min-h-screen bg-[#020617] text-slate-50 antialiased selection:bg-emerald-500/25 selection:text-emerald-100">
         {children}
       </body>
     </html>

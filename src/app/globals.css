@@ -1,68 +1,131 @@
 @import "tailwindcss";
 
+:root {
+  --bg-obsidian: #020617;
+  --surface-rail: #060b16;
+  --surface-panel: #0b1221;
+  --surface-elevated: #0f172a;
+  --border-hairline: #1e293b;
+  --border-strong: #334155;
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --accent-emerald: #22c55e;
+  --accent-sky: #38bdf8;
+}
+
 @theme {
   --font-sans: "Inter", "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --font-mono: "JetBrains Mono", "Cascadia Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-mono: "JetBrains Mono", "Fira Code", "Cascadia Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 }
 
 @layer base {
   html,
   body {
-    background-color: #f8fafc;
-    color: #0b162c;
+    background-color: var(--bg-obsidian);
+    color: var(--text-primary);
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+    color-scheme: dark;
   }
 }
 
-/* Institutional tabular numerals for financial figures */
 .tabular-nums {
   font-variant-numeric: tabular-nums;
 }
 
-/* Subtle custom scrollbar */
+/* Custom dark institutional scrollbar */
 ::-webkit-scrollbar {
   width: 6px;
   height: 6px;
 }
 
 ::-webkit-scrollbar-track {
-  background: transparent;
+  background: var(--bg-obsidian);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #cbd5e1;
+  background: var(--border-hairline);
   border-radius: 9999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #94a3b8;
+  background: var(--border-strong);
 }
 
-/* Range slider styling for institutional precision */
-input[type="range"].institutional-slider {
+/* Dark terminal range slider */
+input[type="range"].terminal-slider {
   -webkit-appearance: none;
   appearance: none;
-  height: 8px;
+  height: 6px;
   border-radius: 9999px;
+  background: var(--border-hairline);
   outline: none;
 }
 
-input[type="range"].institutional-slider::-webkit-slider-thumb {
+input[type="range"].terminal-slider::-webkit-slider-thumb {
   -webkit-appearance: none;
   appearance: none;
   width: 20px;
   height: 20px;
   border-radius: 9999px;
-  background: #0b162c;
-  border: 3px solid #10b981;
+  background: var(--accent-emerald);
+  border: 2px solid var(--bg-obsidian);
   cursor: pointer;
-  box-shadow: 0 2px 8px rgba(11, 22, 44, 0.25);
-  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  box-shadow: 0 2px 10px rgba(34, 197, 94, 0.35);
+  transition: transform 0.15s ease;
 }
 
-input[type="range"].institutional-slider::-webkit-slider-thumb:hover {
-  transform: scale(1.08);
-  box-shadow: 0 3px 12px rgba(16, 185, 129, 0.35);
+input[type="range"].terminal-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+}
+
+/* Marquee animation for bottom live clearing ticker */
+@keyframes ticker-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-ticker {
+  display: flex;
+  width: max-content;
+  animation: ticker-scroll 42s linear infinite;
+}
+
+.animate-ticker:hover,
+.animate-ticker:focus-within,
+.animate-ticker.paused {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-ticker {
+    animation: none;
+  }
+}
+
+/* Clean print formatting for Export IFSCA Sandbox Activity Report (PDF) */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    color-scheme: light !important;
+  }
+  aside,
+  header,
+  footer,
+  button {
+    display: none !important;
+  }
+  main {
+    padding: 0 !important;
+  }
+  .lg\:pl-68 {
+    padding-left: 0 !important;
+  }
 }
