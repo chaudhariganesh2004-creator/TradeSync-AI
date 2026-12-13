@@ -1,10 +1,12 @@
 "use client";
 
 import React from "react";
+import Link from "next/link";
 import { motion } from "framer-motion";
 import {
   Activity,
   ArrowLeftRight,
+  ArrowUpRight,
   Cpu,
   FileCheck2,
   Landmark,
@@ -169,6 +171,14 @@ export function Sidebar() {
             ICEGATE • AIS BoL • SWIFT gpi • LEI • GSTN • OFAC/FATF
           </p>
         </div>
+
+        <Link
+          href="/frontier"
+          className="flex min-h-10 w-full items-center justify-between rounded-lg border border-emerald-500/30 bg-emerald-500/10 px-3 py-2 text-xs font-medium text-emerald-300 transition-colors hover:border-emerald-400/50 hover:bg-emerald-500/20 hover:text-emerald-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400/80"
+        >
+          <span>Frontier Overview</span>
+          <ArrowUpRight className="h-3.5 w-3.5 text-emerald-400" aria-hidden="true" />
+        </Link>
 
         <button
           type="button"
