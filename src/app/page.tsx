@@ -1,5 +1,5 @@
-import { TradeSyncTerminal } from "@/components/TradeSyncTerminal";
+import { ClayShowcasePage } from "@/components/ClayShowcasePage";
 
 export default function HomePage() {
-  return <TradeSyncTerminal />;
+  return <ClayShowcasePage />;
 }

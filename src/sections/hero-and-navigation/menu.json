@@ -1,0 +1,355 @@
+[
+  {
+    "key": "product",
+    "groups": [
+      "Data infrastructure",
+      "Agents",
+      "Orchestration",
+      "Activation",
+      "New: Clay’s global agent"
+    ],
+    "links": [
+      {
+        "title": "Audiences",
+        "url": "https://www.clay.com/audiences",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-0.webp"
+      },
+      {
+        "title": "Data marketplace",
+        "url": "https://www.clay.com/integrations",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-1.avif"
+      },
+      {
+        "title": "Signals and intent",
+        "url": "https://www.clay.com/signals",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-2.png"
+      },
+      {
+        "title": "Waterfall enrichment",
+        "url": "https://www.clay.com/waterfall-enrichment",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-3.avif"
+      },
+      {
+        "title": "Clay's global agent",
+        "url": "https://www.clay.com/agent",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-4.avif"
+      },
+      {
+        "title": "Account agents",
+        "url": "https://www.clay.com/account-agents",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-5.avif"
+      },
+      {
+        "title": "Claygents",
+        "url": "https://www.clay.com/claygent",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-6.png"
+      },
+      {
+        "title": "Inbound SDR agent",
+        "url": "https://www.clay.com/inbound-sdr",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-7.png"
+      },
+      {
+        "title": "Workflows",
+        "url": "https://www.clay.com/workflows",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-8.png"
+      },
+      {
+        "title": "CLI/API",
+        "url": "https://www.clay.com/agent-plugin",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-9.png"
+      },
+      {
+        "title": "Functions",
+        "url": "https://www.clay.com/functions",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-10.png"
+      },
+      {
+        "title": "Ads",
+        "url": "https://www.clay.com/ads",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-11.png"
+      },
+      {
+        "title": "Sequencer",
+        "url": "https://www.clay.com/sequencer",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-12.webp"
+      },
+      {
+        "title": "MCP for reps",
+        "url": "https://www.clay.com/mcp",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-13.png"
+      },
+      {
+        "url": "https://www.clay.com/agent",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-14.avif"
+      }
+    ],
+    "ad": {
+      "label": "New: Clay’s global agent",
+      "title": "Build GTM plays for long-running tasks"
+    }
+  },
+  {
+    "key": "solutions",
+    "groups": [
+      "Data foundations",
+      "Pipeline generation",
+      "Rep productivity",
+      "Department",
+      "Case studies"
+    ],
+    "links": [
+      {
+        "title": "CRM enrichment",
+        "url": "https://www.clay.com/use-cases/crm-enrichment",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-15.avif"
+      },
+      {
+        "title": "TAM sourcing",
+        "url": "https://www.clay.com/use-cases/tam-sourcing",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-16.webp"
+      },
+      {
+        "title": "Territory planning",
+        "url": "https://www.clay.com/use-cases/territory-planning",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-17.webp"
+      },
+      {
+        "title": "Reverse ETL",
+        "url": "https://www.clay.com/use-cases/reverse-etl",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-18.avif"
+      },
+      {
+        "title": "Outbound",
+        "url": "https://www.clay.com/use-cases/outbound",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-19.avif"
+      },
+      {
+        "title": "Automated inbound",
+        "url": "https://www.clay.com/use-cases/inbound-enrichment",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-20.avif"
+      },
+      {
+        "title": "PLG assist",
+        "url": "https://www.clay.com/use-cases/plg-assist",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-21.webp"
+      },
+      {
+        "title": "ABM",
+        "url": "https://www.clay.com/use-cases/abm",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-22.avif"
+      },
+      {
+        "title": "Rep prospecting",
+        "url": "https://www.clay.com/use-cases/rep-prospecting",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-23.webp"
+      },
+      {
+        "title": "Account research",
+        "url": "https://www.clay.com/use-cases/account-research",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-24.avif"
+      },
+      {
+        "title": "Rep assist",
+        "url": "https://www.clay.com/use-cases/rep-assist",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-25.avif"
+      },
+      {
+        "title": "GTM Ops",
+        "url": "https://www.clay.com/clay-for-gtm-ops",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-26.avif"
+      },
+      {
+        "title": "Marketing",
+        "url": "https://www.clay.com/clay-for-marketing",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-27.webp"
+      },
+      {
+        "title": "Sales",
+        "url": "https://www.clay.com/clay-for-sales",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-28.avif"
+      },
+      {
+        "title": "Enterprise",
+        "url": "https://www.clay.com/enterprise",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-29.avif"
+      },
+      {
+        "title": "Startup",
+        "url": "https://www.clay.com/clay-for-startups",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-30.avif"
+      },
+      {
+        "url": "https://www.clay.com/customers"
+      }
+    ],
+    "ad": {
+      "label": "Case studies",
+      "title": "How top GTM teams grow with Clay"
+    }
+  },
+  {
+    "key": "resources",
+    "groups": [
+      "Learn to build on Clay",
+      "Connect with GTM engineers",
+      "Work with GTM engineers",
+      "Partner with Clay",
+      "December 1, 2026"
+    ],
+    "links": [
+      {
+        "title": "University",
+        "url": "https://university.clay.com/",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-31.webp"
+      },
+      {
+        "title": "Skills library",
+        "url": "https://marketplace.clay.com/",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-32.avif"
+      },
+      {
+        "title": "Livestreams",
+        "url": "https://www.clay.com/livestreams",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-33.avif"
+      },
+      {
+        "title": "GTM guides",
+        "url": "https://www.clay.com/guides",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-34.avif"
+      },
+      {
+        "title": "Cohort live classes",
+        "url": "https://university.clay.com/cohorts",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-35.avif"
+      },
+      {
+        "title": "Clay community",
+        "url": "https://community.clay.com/",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-36.webp"
+      },
+      {
+        "title": "Slack",
+        "url": "https://www.clay.com/slack-community",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-37.webp"
+      },
+      {
+        "title": "Live events",
+        "url": "https://luma.com/claylive?k=c",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-38.avif"
+      },
+      {
+        "title": "Startup program",
+        "url": "https://www.clay.com/clay-for-startups",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-39.webp"
+      },
+      {
+        "title": "Campus ambassadors",
+        "url": "https://www.clay.com/clay-campus-ambassadors",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-40.webp"
+      },
+      {
+        "title": "Find Clay experts",
+        "url": "https://www.clay.com/experts",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-41.avif"
+      },
+      {
+        "title": "GTM Engineer job board",
+        "url": "https://www.clay.com/job-board",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-42.avif"
+      },
+      {
+        "title": "Become a partner",
+        "url": "https://www.clay.com/partners",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-43.avif"
+      },
+      {
+        "title": "Solution partners",
+        "url": "https://www.clay.com/partners/solutions",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-44.webp"
+      },
+      {
+        "title": "Integration partners",
+        "url": "https://www.clay.com/partners/integrations",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-45.webp"
+      },
+      {
+        "title": "Private Equity",
+        "url": "https://www.clay.com/clay-for-private-equity",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-46.avif"
+      },
+      {
+        "url": "https://www.clay.com/livestreams/how-to-get-your-first-clients-with-outbound",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-47.avif"
+      }
+    ],
+    "ad": {
+      "label": "December 1, 2026",
+      "title": "How to Get Your First Clients with Outbound"
+    }
+  },
+  {
+    "key": "company",
+    "groups": [
+      "OUR COMPANY",
+      "GET IN TOUCH",
+      "SOCIALS",
+      "The New York Times"
+    ],
+    "links": [
+      {
+        "title": "About",
+        "url": "https://www.clay.com/about",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-48.png"
+      },
+      {
+        "title": "Careers",
+        "url": "https://www.clay.com/careers",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-49.png"
+      },
+      {
+        "title": "Open roles",
+        "url": "https://www.clay.com/jobs",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-50.png"
+      },
+      {
+        "title": "Blog",
+        "url": "https://www.clay.com/blog",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-51.avif"
+      },
+      {
+        "title": "Contact",
+        "url": "https://www.clay.com/contact",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-52.png"
+      },
+      {
+        "title": "Press",
+        "url": "https://www.clay.com/press",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-53.png"
+      },
+      {
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/company/grow-with-clay/",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-54.png"
+      },
+      {
+        "title": "YouTube",
+        "url": "https://www.youtube.com/@GrowWithClay",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-55.png"
+      },
+      {
+        "title": "X",
+        "url": "https://x.com/clay",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-56.png"
+      },
+      {
+        "url": "https://www.nytimes.com/2026/09/09/business/dealbook/clay-ai-fundraising.html?smid=url-share&unlocked_article_code=1._1A.E5rN.MeYsbgEsUKbB",
+        "img": "https://assets.21st.dev/42nd/studio/99e4bb6b8c22e93759e3ab563cc77e964d6cda7a652a6923bbc831aa33293621/assets/menu-57.avif"
+      }
+    ],
+    "ad": {
+      "label": "The New York Times",
+      "title": "Clay, an A.I. Sales Tool Provider, Raises $115 Million"
+    }
+  }
+]

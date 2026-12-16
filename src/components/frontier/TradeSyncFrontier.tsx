@@ -233,7 +233,7 @@ export function TradeSyncFrontier() {
               </p>
             </div>
             <Link
-              href="/"
+              href="/terminal"
               className="inline-flex items-center gap-2 rounded-lg border border-emerald-500/40 bg-emerald-500/15 px-4 py-2.5 font-mono text-xs font-semibold text-emerald-300 transition-colors hover:bg-emerald-500/25"
             >
               <Cpu className="h-4 w-4" aria-hidden="true" />
@@ -375,7 +375,7 @@ export function TradeSyncFrontier() {
                   Inspect live 6-point Oracle verification, secondary Bid/Ask spreads, and FEMA compliance logs inside the terminal.
                 </p>
                 <Link
-                  href="/"
+                  href="/terminal"
                   className="inline-flex min-h-10 items-center justify-center gap-2 rounded-lg bg-emerald-500 px-4 text-xs font-semibold text-slate-950 transition-colors hover:bg-emerald-400"
                 >
                   <Landmark className="h-4 w-4" aria-hidden="true" />
@@ -480,7 +480,7 @@ export function TradeSyncFrontier() {
               </p>
             </div>
             <Link
-              href="/"
+              href="/terminal"
               className="inline-flex min-h-11 shrink-0 items-center gap-2 rounded-xl bg-emerald-500 px-5 text-sm font-semibold text-slate-950 transition-colors hover:bg-emerald-400"
             >
               Launch ITFS Terminal
